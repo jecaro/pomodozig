@@ -67,6 +67,6 @@ program shipped with `libnotify`. It can be disabled with the `-s` flag.
 
 [nix]: https://nixos.org/
 [releases]: https://github.com/jecaro/pomodozig/releases
-[status-png]: https://github.com/jecaro/pomodozig/workflows/CI/badge.svg
-[status]: https://github.com/jecaro/pomodozig/actions
+[status-png]: https://github.com/jecaro/pomodozig/actions/workflows/nix-build.yml/badge.svg?branch=main
+[status]: https://github.com/jecaro/pomodozig/actions/workflows/nix-build.yml
 
