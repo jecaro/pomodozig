@@ -44,7 +44,7 @@ pub fn parseArgs(args: []const []const u8) !Options {
         }
         // help
         else if (std.mem.eql(u8, arg, "-h")) {
-            return .{ .help = void{} };
+            return .{ .help = {} };
         }
         // error
         else {
